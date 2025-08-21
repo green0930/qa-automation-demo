@@ -1,0 +1,3 @@
+# Ignore everything in reports except latest report
+reports/*
+!reports/test_report.html
